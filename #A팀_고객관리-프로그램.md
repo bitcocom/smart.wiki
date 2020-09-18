@@ -12,7 +12,7 @@
 
 ### - 제출소스 코드 -
 
-public class **foodDTO **{
+public class foodDTO{
 	
 	// 1. 속성정의 및 정보은닉(캡슐화)
 	private String name;
@@ -71,7 +71,7 @@ public class **foodDTO **{
 	}
 }
 --
-public class **main **{
+public class main{
 
 	public static void main(String[] args) {
 		

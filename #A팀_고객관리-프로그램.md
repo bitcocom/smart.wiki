@@ -70,7 +70,10 @@ public class foodDTO{
 		return "foodDTO [name=" + name + ", price=" + price + ", manufac=" + manufac + ", date=" + date + "]";
 	}
 }
---
+
+
+***
+
 public class main{
 
 	public static void main(String[] args) {
